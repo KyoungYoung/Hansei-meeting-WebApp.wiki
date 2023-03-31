@@ -22,8 +22,8 @@
 
 ### **김경영, 지윤식, 이찬우, 정지훈, 변혜림, 박동주** 
 
-#### 프론트 : TypeScript, Next.js
-#### 백엔드 : TypeScript, NestJS, MySQL, TypeORM
+#### 프론트 : TypeScript, Next.js (정지훈, 이찬우, 변혜림, 박동주)
+#### 백엔드 : TypeScript, NestJS, MySQL, TypeORM (김경영, 지윤식)
  
 ---
 <br>
